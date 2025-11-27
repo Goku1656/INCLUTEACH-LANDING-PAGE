@@ -1,0 +1,252 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>IncluTeach – Educación inclusiva</title>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styless.css" />
+</head>
+<body>
+
+  <!-- NAV -->
+  <header class="nav">
+    <div class="nav__wrap container">
+      <a class="brand" href="#inicio">
+        <img src="assets/logo.png" alt="IncluTeach" class="brand__logo">
+        <span class="brand__name">IncluTeach</span>
+      </a>
+      <nav class="menu" id="menu">
+        <a href="#inicio">INICIO</a>
+        <a href="#nosotros">NOSOTROS</a>
+        <a href="#quehacemos">QUÉ HACEMOS</a>
+        <a href="#comofunciona">CÓMO FUNCIONA</a>
+        <a href="#comunidad">COMUNIDAD</a>
+        <a href="#contacto">CONTACTO</a>
+      </nav>
+      <a class="btn btn--pill btn--primary nav__cta" href="#contacto">IR AL APLICATIVO</a>
+      <button class="hamburger" id="hamburger" aria-label="Abrir menú" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </header>
+
+  <!-- INICIO -->
+  <section id="inicio" class="hero">
+    <div class="hero__bg"></div>
+    <div class="container hero__content">
+      <h1 class="hero__title">Educación inclusiva, tecnología con propósito</h1>
+      <p class="hero__desc">
+        IncluTeach conecta a familias, docentes y especialistas para compartir experiencias,
+        información y recursos sobre educación inclusiva.
+      </p>
+      <div class="hero__actions">
+        <a class="btn btn--primary" href="#comofunciona">Explora IncluTeach</a>
+        <a class="btn btn--outline" href="#contacto">Ir al aplicativo</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- NOSOTROS -->
+  <section id="nosotros" class="section section--alt">
+    <div class="container">
+      <h2 class="section__title">Sobre nosotros</h2>
+      <p class="section__lead">
+        Somos una comunidad que impulsa la inclusión educativa. Promovemos la colaboración entre familias,
+        docentes y especialistas para mejorar las oportunidades de aprendizaje de todas las personas.
+      </p>
+      <div class="values-grid">
+        <div class="value"><img src="assets/empatia.png" alt=""><h4>Empatía</h4></div>
+        <div class="value"><img src="assets/colaboracion.png" alt=""><h4>Colaboración</h4></div>
+        <div class="value"><img src="assets/conocimiento.png" alt=""><h4>Conocimiento</h4></div>
+        <div class="value"><img src="assets/inclusion.png" alt=""><h4>Inclusión</h4></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- QUÉ HACEMOS -->
+  <section id="quehacemos" class="section">
+    <div class="container">
+      <h2 class="section__title">Acompañamos el aprendizaje desde cada rol</h2>
+      <p class="roles-intro">
+        En IncluTeach creemos que todos los actores en la educación inclusiva tienen un papel esencial.
+        Por eso, nuestra plataforma ofrece herramientas diseñadas tanto para familiares como para docentes
+        y especialistas, fortaleciendo el aprendizaje desde diferentes perspectivas.
+      </p>
+
+      <div class="roles-grid">
+        <div class="role">
+          <img src="assets/familiares.png" alt="Familiares" class="role__img circle">
+          <div class="role__info">
+            <h3>Familiares</h3>
+            <p>
+              Acceden a información confiable sobre educación inclusiva, participan en foros y descubren materiales
+              multimedia, investigaciones y recursos que les ayudan a acompañar el aprendizaje de sus hijos.
+            </p>
+          </div>
+        </div>
+
+        <div class="role role--right">
+          <div class="role__info">
+            <h3>Docentes y Especialistas</h3>
+            <p>
+              Además de acceder a la información y recursos disponibles, pueden crear publicaciones,
+              abrir foros de discusión y compartir materiales que enriquezcan el conocimiento colectivo.
+            </p>
+          </div>
+          <img src="assets/docentes y especialistas.png" alt="Docentes y Especialistas" class="role__img rect">
+        </div>
+      </div>
+
+      <p class="section__foot">
+        <em>🌱 En IncluTeach, cada experiencia compartida ayuda a construir una educación más inclusiva.</em>
+      </p>
+    </div>
+  </section>
+
+  <!-- CÓMO FUNCIONA -->
+  <section id="comofunciona" class="section section--alt">
+    <div class="container">
+      <h2 class="section__title">Una experiencia sencilla y colaborativa</h2>
+      <p class="section__lead">
+        En IncluTeach, aprender y compartir es muy fácil.
+        Solo necesitas registrarte, explorar los recursos disponibles y formar parte de una comunidad que crece con cada aporte.
+      </p>
+
+      <div class="flip-grid big">
+        <div class="flip-card">
+          <div class="flip-front">
+            <img src="assets/registrate.png" alt="Registrate" class="flip-img">
+            <h3>1. Crear cuenta</h3>
+          </div>
+          <div class="flip-back"><p>Crea tu cuenta de forma gratuita y personaliza tu perfil como familiar, docente o especialista.</p></div>
+        </div>
+
+        <div class="flip-card">
+          <div class="flip-front">
+            <img src="assets/explora.png" alt="Explora" class="flip-img">
+            <h3>2. Comenta y comparte</h3>
+          </div>
+          <div class="flip-back"><p>Comenta, comparte experiencias o inicia tus propias conversaciones.</p></div>
+        </div>
+
+        <div class="flip-card">
+          <div class="flip-front">
+            <img src="assets/participa.png" alt="Participa" class="flip-img">
+            <h3>3. Descubre publicaciones</h3>
+          </div>
+          <div class="flip-back"><p>Descubre publicaciones, foros y materiales creados por la comunidad.</p></div>
+        </div>
+
+        <div class="flip-card">
+          <div class="flip-front">
+            <img src="assets/crea y contribuye.png" alt="Crea y contribuye" class="flip-img">
+            <h3>4. Genera recursos</h3>
+          </div>
+          <div class="flip-back"><p>Si eres docente o especialista, genera tus propios recursos o foros.</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- COMUNIDAD -->
+  <section id="comunidad" class="section">
+    <div class="container">
+      <h2 class="section__title">Nuestra comunidad</h2>
+      <p class="section__lead">Aprende, comparte y transforma la educación con foros, recursos y multimedia.</p>
+
+      <div class="flip-grid">
+        <div class="flip-card">
+          <div class="flip-front">
+            <img src="assets/foro.png" alt="Foros de diálogo" class="flip-img">
+            <h3>Foros de diálogo</h3>
+          </div>
+          <div class="flip-back"><p>Espacios donde familias y especialistas comparten dudas, experiencias y consejos prácticos.</p></div>
+        </div>
+
+        <div class="flip-card">
+          <div class="flip-front">
+            <img src="assets/recursos.png" alt="Recursos educativos" class="flip-img">
+            <h3>Recursos educativos</h3>
+          </div>
+          <div class="flip-back"><p>Materiales, investigaciones y guías accesibles creadas por la comunidad.</p></div>
+        </div>
+
+        <div class="flip-card">
+          <div class="flip-front">
+            <img src="assets/publicaciones.png" alt="Publicaciones" class="flip-img">
+            <h3>Publicaciones</h3>
+          </div>
+          <div class="flip-back"><p>Docentes y especialistas publican artículos o reflexiones sobre inclusión educativa.</p></div>
+        </div>
+
+        <div class="flip-card">
+          <div class="flip-front">
+            <img src="assets/multimedia.png" alt="Multimedia" class="flip-img">
+            <h3>Multimedia</h3>
+          </div>
+          <div class="flip-back"><p>Videos, podcasts e historias inspiradoras sobre inclusión y aprendizaje.</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+   <!-- CONTACTO -->
+  <section id="contacto" class="section section--alt">
+    <div class="container">
+      <h2 class="section__title">Contáctanos</h2>
+      <p class="section__lead">¿Quieres formar parte o saber más? Escríbenos, estaremos encantados de leerte.</p>
+
+      <form class="form" id="contactForm" novalidate>
+        <div class="form__field">
+          <label for="nombre">Nombre</label>
+          <input id="nombre" name="nombre" type="text" required placeholder="Tu nombre">
+        </div>
+        <div class="form__field">
+          <label for="email">Correo</label>
+          <input id="email" name="email" type="email" required placeholder="tunombre@correo.com">
+        </div>
+        <div class="form__field form__field--full">
+          <label for="mensaje">Mensaje</label>
+          <textarea id="mensaje" name="mensaje" rows="5" required placeholder="Cuéntanos en qué te ayudamos"></textarea>
+        </div>
+        <button class="btn btn--primary btn--block" type="submit">Enviar</button>
+      </form>
+    </div>
+  </section>
+
+  <!-- MODAL DE NOTIFICACIÓN -->
+  <div id="modal" class="modal">
+    <div class="modal__content">
+      <h3 id="modalMessage"></h3>
+      <button id="modalClose" class="btn btn--primary">Aceptar</button>
+    </div>
+  </div>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <div class="container footer__wrap">
+      <div class="footer__brand"><img src="assets/logo.png" alt="" class="footer__logo"><span>IncluTeach</span></div>
+      <ul class="footer__links">
+        <li><a href="#inicio">INICIO</a></li>
+        <li><a href="#nosotros">NOSOTROS</a></li>
+        <li><a href="#quehacemos">QUÉ HACEMOS</a></li>
+        <li><a href="#comofunciona">CÓMO FUNCIONA</a></li>
+        <li><a href="#comunidad">COMUNIDAD</a></li>
+        <li><a href="#contacto">CONTACTO</a></li>
+      </ul>
+      <div class="footer__social">
+        <p>Síguenos</p>
+        <div class="footer__icons">
+          <a href="https://facebook.com" target="_blank"><img src="assets/facebook.png" alt="Facebook"></a>
+          <a href="https://whatsapp.com" target="_blank"><img src="assets/whatsapp.png" alt="WhatsApp"></a>
+          <a href="https://instagram.com" target="_blank"><img src="assets/instagram.png" alt="Instagram"></a>
+        </div>
+      </div>
+    </div>
+    <div class="footer__copy">© 2025 IncluTeach. Todos los derechos reservados.</div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
